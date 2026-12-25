@@ -54,7 +54,10 @@
 | `js/photos.js` | 写真フォルダの読み込み |
 | `data/palette.js` | 和色のパレットと、複雑さの目盛り |
 
-ライセンスは準備中です。決まりしだい、ここに記載します。
+## ライセンス
+
+コードは [Apache License 2.0](LICENSE) で公開しています。商用を含めて自由に使い、改造し、再配布できます。
+「RO-SCOPE」の名称の使用は、このライセンスでは許諾していません（出どころを示すための記載を除く）。nogimetogo.com に掲載している写真も対象外です。
 
 ## 不具合の報告
 
@@ -110,7 +113,8 @@ No installation and no server: it runs in the browser on your computer. The butt
 
 ### License
 
-The license is being decided and will be stated here.
+The code is released under the [Apache License 2.0](LICENSE). You may use, modify and redistribute it, including commercially.
+The license does not grant permission to use the "RO-SCOPE" name, except to describe where the code came from. The photographs on nogimetogo.com are not covered either.
 
 ### Bug reports
 
