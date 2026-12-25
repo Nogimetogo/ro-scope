@@ -113,9 +113,9 @@
       const score = bests[k].reduce((sum, best, n) => sum + Math.sqrt(best / maxima[n]) * weights[n], 0) / weightSum;
       all.push([score, photo, raw]);
     });
-    // 写真に少ない色（鮮やかな和色など）でも、いちばん近い写真から最低12枚は並べる
+    // 写真が少ないときや、写真に無い色のときも、いちばん近い写真から12枚は並べる
     all.sort((x, y) => y[2] - x[2]);
-    all.forEach(([sc, p, raw], k) => { if (raw >= .06 || (k < 12 && raw >= .005)) scored.push([sc, p]); });
+    all.forEach(([sc, p, raw], k) => { if (raw >= .06 || k < 12) scored.push([sc, p]); });
     // 写真の複雑さスコアで絞る：色面の複雑さ ±0.15 から始め、12枚に満たなければ幅を広げる
     let band = .15;
     const near = () => scored.filter(([, p]) => Math.abs(complexity - p.complexity) <= band);
