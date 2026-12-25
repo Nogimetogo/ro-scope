@@ -1,6 +1,6 @@
 # RO-SCOPE（ロスコープ）
 
-写真を色面に変えるブラウザツールです。現在制作中です。
+抽象画を生成し、そのイメージに近い画像を探し出すブラウザツールです。現在制作中です。
 
 [nogimetogo.com](https://nogimetogo.com/) の作品「ロスコープ」から生まれました。
 
@@ -15,7 +15,7 @@
 
 ---
 
-RO-SCOPE is a browser tool that turns photographs into fields of color. It is a work in progress, and grew out of a piece on [nogimetogo.com](https://nogimetogo.com/).
+RO-SCOPE is a browser tool that generates an abstract painting, then finds the images closest to it in feel. It is a work in progress, and grew out of a piece on [nogimetogo.com](https://nogimetogo.com/).
 
 If you find a bug, please report it in [Issues](https://github.com/Nogimetogo/ro-scope/issues). I can't promise individual replies or a date for a fix, but reports help improve the tool.
 
