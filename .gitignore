@@ -1,0 +1,3 @@
+# 自分の写真を誤って公開しないように、photos の中身は README.txt だけを管理する
+photos/*
+!photos/README.txt

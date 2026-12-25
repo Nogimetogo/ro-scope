@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RO-SCOPE</title>
+<meta name="description" content="抽象画を生成し、名前を付け、似た色の画像を探し出すブラウザツール">
+<link rel="stylesheet" href="./css/ro-scope.css">
+</head>
+<body>
+<header>
+  <h1>RO-SCOPE</h1>
+  <p>絵を押すと、新しい抽象画が生まれます。</p>
+</header>
+<main id="ro-scope" class="ro-scope">
+  <p id="broken" class="ro-scope__broken">ツールを読み込めませんでした。ZIPファイルを展開（すべて展開）してから、フォルダの中の index.html を開いてください。</p>
+  <div class="ro-scope__studio">
+    <div class="ro-scope__bars">
+      <div class="ro-scope__strip" data-tone="muted" role="group" aria-label="Muted colors"></div>
+      <div class="ro-scope__strip" data-tone="bright" role="group" aria-label="Bright colors"></div>
+    </div>
+    <canvas class="ro-scope__canvas" width="420" height="630" tabindex="0" role="button" aria-label="新しい抽象画を描く"></canvas>
+  </div>
+  <section class="ro-scope__source" aria-label="写真を選ぶ">
+    <button type="button" id="choose-folder">写真フォルダを選ぶ</button>
+    <button type="button" id="choose-files">写真を選ぶ</button>
+    <input type="file" id="folder-input" webkitdirectory multiple hidden>
+    <input type="file" id="files-input" accept="image/*" multiple hidden>
+    <p class="ro-scope__status" role="status">photos フォルダに写真を入れて選ぶと、絵に近い色の写真が下に並びます。写真はこのパソコンの外へ送られません。</p>
+  </section>
+  <p class="ro-scope__count" aria-live="polite"></p>
+  <div class="ro-scope__results"></div>
+</main>
+<dialog id="viewer" class="viewer" aria-label="写真"><img alt=""><p></p></dialog>
+
+<script src="./data/palette.js"></script>
+<script src="./js/naming-en.js"></script>
+<script src="./js/naming.js"></script>
+<script src="./js/analyze.js"></script>
+<script src="./js/ro-scope.js"></script>
+<script src="./js/photos.js"></script>
+</body>
+</html>
