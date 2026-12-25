@@ -5,6 +5,8 @@
 > **今すぐ試すには:** [nogimetogo.com](https://nogimetogo.com/) を開き、メニューの「RO-SCOPE」を選んでください。
 > このリポジトリはオープンソース公開の準備中で、ツールのコードはまだ入っていません。以下は、nogimetogo.com で動いている版の説明です。
 
+[nogimetogo.com](https://nogimetogo.com/) の作品「ロスコープ」から生まれました。
+
 [English](#english)
 
 ## できること
@@ -43,6 +45,8 @@ RO-SCOPE is a browser tool that generates an abstract painting, gives it a name,
 
 > **Try it now:** open [nogimetogo.com](https://nogimetogo.com/) and choose "RO-SCOPE" in the menu.
 > This repository is being prepared for an open-source release and does not contain the tool's code yet. The description below is of the version running on nogimetogo.com.
+
+It grew out of "Rothkoscope", a piece on [nogimetogo.com](https://nogimetogo.com/).
 
 ### What it does
 
